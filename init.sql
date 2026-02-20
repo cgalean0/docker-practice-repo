@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS items (
+    id INTEGER PRIMARY KEY,
+    name VARCHAR(30) NOT NULL,
+    price DOUBLE NOT NULL,
+    amount INT NOT NULL,
+    CONSTRAINT CHECK (amount >= 0)
+)
